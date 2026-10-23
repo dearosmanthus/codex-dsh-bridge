@@ -1,0 +1,10 @@
+{
+  "executable": "/absolute/path/to/node-or-electron",
+  "entrypoint": "/absolute/path/to/official-dsh-sdk-entry.mjs",
+  "desktopConfig": "~/path/to/official-dsh/desktop-config.yml",
+  "credentialsPath": "~/path/to/official-dsh/credentials.yaml",
+  "defaultProvider": "your-provider-id",
+  "defaultModel": "your-model-id",
+  "maxConcurrentTasks": 2,
+  "workerRoutes": []
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "default",
+      "provider": "your-provider-id",
+      "model": "your-model-id",
+      "note": "User-configured default DSH route",
+      "evidence": "user-provided"
+    },
+    {
+      "id": "secondary",
+      "provider": "your-second-provider-id",
+      "model": "your-second-model-id",
+      "note": "Optional second exact route",
+      "evidence": "user-provided"
+    }
+  ],
+  "tasks": {
+    "research": {"label": "资料整理", "candidates": ["default", "secondary"]},
+    "ui": {"label": "界面与交互", "candidates": ["default", "secondary"]},
+    "implementation": {"label": "实现", "candidates": ["default", "secondary"]},
+    "qa": {"label": "测试", "candidates": ["default", "secondary"]},
+    "bugfix": {"label": "缺陷修复", "candidates": ["default", "secondary"]},
+    "coordination": {"label": "协调", "candidates": ["default", "secondary"]}
+  }
+}

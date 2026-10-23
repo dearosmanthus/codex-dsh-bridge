@@ -1,0 +1,35 @@
+{
+  "name": "codex-dsh-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable local Codex-to-DeepSeek Harness SDK collaboration bridge",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "codex-dsh-bridge": "bin/codex-dsh-bridge.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "scripts",
+    "skills",
+    "docs",
+    "examples",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "yaml": "2.9.1",
+    "zod": "4.6.5"
+  }
+}

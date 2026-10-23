@@ -1,0 +1,16 @@
+node_modules/
+config.json
+model-routing.json
+.env
+.env.*
+!examples/.env.example
+*.local.json
+credentials*
+runs/
+runtime-home/
+backups/
+dist/
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
