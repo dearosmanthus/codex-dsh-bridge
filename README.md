@@ -78,4 +78,4 @@ Windows 打包：`powershell -File scripts/package.ps1`，生成源码 ZIP 与�
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。第三方依赖、官方 SDK 协议与“不打包运行时”的说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+MITNC-1.0，见 [LICENSE](LICENSE)。第三方依赖、官方 SDK 协议与“不打包运行时”的说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
