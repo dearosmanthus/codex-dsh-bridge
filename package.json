@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Portable local Codex-to-DeepSeek Harness SDK collaboration bridge",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22"
   },
