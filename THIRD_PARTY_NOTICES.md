@@ -47,7 +47,7 @@ Pinned in `package.json` and `package-lock.json`; installed by you, not vendored
 | `yaml` | 2.9.1 | ISC | <https://www.npmjs.com/package/yaml> |
 | `zod` | 4.6.5 | MIT | <https://www.npmjs.com/package/zod> |
 
-Transitive dependencies are resolved by npm from the public registry and keep their own licenses; after `npm ci --ignore-scripts`, the authoritative texts are the `LICENSE` files inside `node_modules/<package>/`. A dependency's license does not extend to this project, and this project's MIT license does not extend to dependencies.
+Transitive dependencies are resolved by npm from the public registry and keep their own licenses; after `npm ci --ignore-scripts`, the authoritative texts are the `LICENSE` files inside `node_modules/<package>/`. A dependency's license does not extend to this project, and this project's MITNC-1.0 license does not extend to dependencies.
 
 直接依赖的版本与许可证如上；传递依赖的许可证文本以安装后的 `node_modules` 内文件为准。
 
@@ -65,4 +65,4 @@ Model calls are made against the provider and model you configure. Usage is bill
 
 ## License / 许可证
 
-This project is MIT licensed — see [LICENSE](LICENSE).
+This project's original code is licensed under MITNC-1.0 — see [LICENSE](LICENSE).
