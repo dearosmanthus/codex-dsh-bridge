@@ -71,4 +71,4 @@ On Windows, `powershell -File scripts/package.ps1` creates the source ZIP with p
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Third-party components, the official SDK protocol and the "no bundled runtime" statement: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MITNC-1.0 — see [LICENSE](LICENSE). Third-party components, the official SDK protocol and the "no bundled runtime" statement: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
